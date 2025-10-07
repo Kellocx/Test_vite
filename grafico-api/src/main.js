@@ -9,10 +9,10 @@ async function getData() {
   if (!res.ok) throw new Error("errore nel recupero dei dati");
 
   const data = await res.json(); // converte la risposta in formato JSON
-  console.log(data);
+  //console.log(data);
 
   const labels = data.daily.time;
-  console.log(labels);
+  //console.log(labels);
 
   const maxTemp = data.daily.temperature_2m_max;
   const minTemp = data.daily.temperature_2m_min;
